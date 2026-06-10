@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Travel Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+
+        <img
+            class="hero"
+            src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80"
+            alt="Travel">
+
+        <h1> Travel Planner</h1>
+        <p class="subtitle">Plan your next adventure</p>
+
+        <form id="travelForm">
+
+            <label for="name"> Full Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email"> Email</label>
+            <input type="email" id="email" required>
+
+            <label for="country"> Country</label>
+            <select id="country" required>
+                <option value="">Select a country</option>
+                <option value="Brazil">Brazil</option>
+                <option value="Ireland">Ireland</option>
+                <option value="Spain">Spain</option>
+                <option value="Italy">Italy</option>
+                <option value="Japan">Japan</option>
+            </select>
+
+            <label for="departure"> Departure Date</label>
+            <input type="date" id="departure" required>
+
+            <label for="return"> Return Date</label>
+            <input type="date" id="return" required>
+
+            <label for="travelType"> Travel Type</label>
+            <select id="travelType" required>
+                <option value="">Select</option>
+                <option value="Vacation">Vacation</option>
+                <option value="Business">Business</option>
+                <option value="Study">Study</option>
+            </select>
+
+            <button type="submit">Plan My Trip </button>
+
+        </form>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
